@@ -6,13 +6,31 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 
 @Database(
-    entities = [TodoEntity::class],
-    version = 2,
+    entities = [TodoEntity::class, UserEntity::class, TreinoEntity::class, ExercicioEntity::class],
+    version = 3,
 )
 abstract class TodoDatabase : RoomDatabase() {
-
     abstract val todoDao: TodoDao
+    abstract val userDao: UserDao
+    abstract val treinoDao: TreinoDao
+    abstract val exercicioDao: ExercicioDao
+
 }
+
+/*
+abstract class UserDatabase : RoomDatabase() {
+    abstract val userDao: UserDao
+}
+
+abstract class TreinoDatabase : RoomDatabase() {
+    abstract val treinoDao: TreinoDao
+}
+
+abstract class ExercicioDatabase : RoomDatabase() {
+    abstract val exercicioDao: ExercicioDao
+}
+*/
+
 
 object TodoDatabaseProvider {
 

@@ -119,21 +119,6 @@ fun ListContent(
     }
 }
 
-@Preview
-@Composable
-private fun ListContentPreview() {
-    ToDoListRoomP1Theme  {
-        ListContent(
-            todos = listOf(
-                todo1,
-                todo2,
-                todo3,
-            ),
-            onEvent = {}
-        )
-    }
-}
-
 
 //navigateToAddEditScreen: (id: Long?) -> Unit   //deixa a resposabilidade de navegacao para classe TodoNavHost
 // .consumeWindowInsets(paddingValues),  //padding na listagem (pega it do scaffold)
